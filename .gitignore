@@ -1,0 +1,8 @@
+# Compiled binaries
+*.dylib
+*.so
+*.o
+
+# Python
+__pycache__/
+*.pyc
